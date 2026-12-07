@@ -114,6 +114,25 @@ def main() -> None:
         f"3D Density: {compute_3d_density(dense_recon > 127):.4f}"
     )
 
+    # Save side-by-side synthetic comparison image (GT | Pre-Interp | Post-Interp)
+    assets_dir = Path(__file__).resolve().parent / "assets"
+    assets_dir.mkdir(exist_ok=True)
+    panel = np.hstack([bin_gt, bin_pre, bin_post])
+    panel_bgr = cv2.cvtColor(panel, cv2.COLOR_GRAY2BGR)
+    w = bin_gt.shape[1]
+    for idx, label in enumerate(["Ground Truth", "Sparse Pre-Interp", "5th-Order Spline"]):
+        cv2.putText(
+            panel_bgr,
+            label,
+            (idx * w + 6, 14),
+            cv2.FONT_HERSHEY_SIMPLEX,
+            0.38,
+            (0, 220, 255),
+            1,
+            cv2.LINE_AA,
+        )
+    cv2.imwrite(str(assets_dir / "synthetic_comparison.png"), panel_bgr)
+
 
 if __name__ == "__main__":
     main()

@@ -41,9 +41,13 @@ python -m unittest discover -s tests -v
 
 To reproduce Section 4 / Fig. 6 on public volumetric OCTA data, download the **OCTA-500** dataset (Li et al., *Med. Image Anal.* 2024;93:103092) and pass extracted B-scan stacks into `densify_volume_spline` and `project_en_face_std`.
 
+![Synthetic 3D OCTA Densification Comparison](assets/synthetic_comparison.png)
+
 ---
 
 ## Ethics Approval, Clinical Context & Data Policy
+
+- **Research Disclaimer & License:** Released under the **MIT License** for academic and research use only; this software is not a certified medical device.
 
 - **Clinical Origin & Translation:** The research concept and clinical motivation originated with **Dr. Elias Khalili Pour** (Retina Ward, Farabi Eye Hospital, Tehran University of Medical Sciences). Building on this research, **Pooya Janani** is developing the follow-on clinical software product aimed at helping ophthalmologists and clinicians improve diagnostic assessment in clinical practice.
 - **Ethics Approval:** The clinical study associated with this method was conducted in accordance with the Declaration of Helsinki and approved by the **Tehran University of Medical Sciences Ethics Committee (Approval No. `IR.TUMS.FARABIH.REC.1403.024`)** at Farabi Eye Hospital. All participants provided informed consent.
