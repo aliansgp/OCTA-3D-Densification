@@ -17,6 +17,8 @@ Commercial 70 kHz SD-OCTA systems (e.g., Optovue RTVue-XR) acquire sparse 304-B-
 3. **5th-Order Spline Densification & *En Face* Projection (`densify_volume_spline`, `project_en_face_std`)**: Resamples `(304, H, W)` volumes to `(601, H, W)` isotropic grids along the y-axis via 5th-order B-spline interpolation and computes depth-wise standard deviation *en face* projections.
 4. **ECC Registration & Quantitative Evaluation (`register_ecc`, `compute_dice`, `compute_3d_density`)**: Aligns reconstructed *en face* maps to reference projections using Enhanced Correlation Coefficient (ECC) affine optimization (up to 5,000 iterations, `1e-6` convergence) and computes Dice, Jaccard, 2D density, and 3D volumetric vessel density.
 
+![4-Phase OCTA 3D Densification Pipeline](assets/pipeline_overview.png)
+
 ---
 
 ## Reported Benchmark Results (Table 1, 16 Clinical Eyes)
@@ -41,7 +43,7 @@ python -m unittest discover -s tests -v
 
 To reproduce Section 4 / Fig. 6 on public volumetric OCTA data, download the **OCTA-500** dataset (Li et al., *Med. Image Anal.* 2024;93:103092) and pass extracted B-scan stacks into `densify_volume_spline` and `project_en_face_std`.
 
-![Synthetic 3D OCTA Densification Comparison](assets/synthetic_comparison.png)
+![OCTA-500 Public Dataset 2D and 3D Validation (Fig. 6)](assets/octa500_validation.png)
 
 ---
 
