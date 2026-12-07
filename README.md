@@ -43,8 +43,9 @@ To reproduce Section 4 / Fig. 6 on public volumetric OCTA data, download the **O
 
 ---
 
-## Ethics Approval & Clinical Data Policy
+## Ethics Approval, Clinical Context & Data Policy
 
+- **Clinical Origin & Translation:** The research concept and clinical motivation originated with **Dr. Elias Khalili Pour** (Retina Ward, Farabi Eye Hospital, Tehran University of Medical Sciences). Building on this research, **Pooya Janani** is developing the follow-on clinical software product aimed at helping ophthalmologists and clinicians improve diagnostic assessment in clinical practice.
 - **Ethics Approval:** The clinical study associated with this method was conducted in accordance with the Declaration of Helsinki and approved by the **Tehran University of Medical Sciences Ethics Committee (Approval No. `IR.TUMS.FARABIH.REC.1403.024`)** at Farabi Eye Hospital. All participants provided informed consent.
 - **Data Availability:** **No clinical or patient-identifiable OCTA images are included in this repository.** Per the published Data Availability statement, the clinical dataset (16 eyes: 9 healthy controls, 7 diabetic retinopathy) is available only upon reasonable request from the corresponding authors.
 
